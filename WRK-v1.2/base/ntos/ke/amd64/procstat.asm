@@ -306,16 +306,16 @@ KfFrame struct
         P5Home  dq ?                    ;
         OldIrql dd ?                    ; previous IRQL
         Fill1   dd ?                    ; fill
-        SavedXmm6 db 16 dup (?)         ; saved nonvolatile floating registers
-        SavedXmm7 db 16 dup (?)         ;
-        SavedXmm8 db 16 dup (?)         ;
-        SavedXmm9 db 16 dup (?)         ;
-        SavedXmm10 db 16 dup (?)        ;
-        SavedXmm11 db 16 dup (?)        ;
-        SavedXmm12 db 16 dup (?)        ;
-        SavedXmm13 db 16 dup (?)        ;
-        SavedXmm14 db 16 dup (?)        ;
-        SavedXmm15 db 16 dup (?)        ;
+        SavedXmm6 xmmword ?             ; saved nonvolatile floating registers
+        SavedXmm7 xmmword ?             ;
+        SavedXmm8 xmmword ?             ;
+        SavedXmm9 xmmword ?             ;
+        SavedXmm10 xmmword ?            ;
+        SavedXmm11 xmmword ?            ;
+        SavedXmm12 xmmword ?            ;
+        SavedXmm13 xmmword ?            ;
+        SavedXmm14 xmmword ?            ;
+        SavedXmm15 xmmword ?            ;
         Fill2   dq ?                    ; fill
 KfFrame ends
 

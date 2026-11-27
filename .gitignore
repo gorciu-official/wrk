@@ -1,0 +1,8 @@
+**/.wineprefix/
+**/WRK-v1.2/**/BUILD/*/*.obj
+**/WRK-v1.2/**/BUILD/*/*.map
+**/WRK-v1.2/**/BUILD/*/*.def
+**/WRK-v1.2/**/BUILD/*/*.lib
+**/WRK-v1.2/**/BUILD/*/*.exp
+**/WRK-v1.2/**/BUILD/*/*.pdb
+**/WRK-v1.2/wrk-build.log
