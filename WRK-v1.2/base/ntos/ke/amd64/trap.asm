@@ -2132,8 +2132,6 @@ KiSS60: mov     eax, STATUS_INVALID_SYSTEM_SERVICE ; set return status
 
         TRAP_ENTRY KiServiceLinkage
 
-        .allocstack 0
-
         END_PROLOGUE
 
         ret                             ;

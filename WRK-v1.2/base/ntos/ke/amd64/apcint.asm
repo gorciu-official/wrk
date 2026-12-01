@@ -1,22 +1,5 @@
-        title  "Asynchronous Procedure Call Interrupt"
+title  "Asynchronous Procedure Call Interrupt"
 
-; before we start we need to fix some linking shit so this fixes it:
-_TEXT segment para 'CODE'
-        public __GSHandlerCheck
-        public __GSHandlerCheck_SEH
-
-__GSHandlerCheck proc
-        mov     eax, 1          ; ExceptionContinueSearch
-        ret
-__GSHandlerCheck endp
-
-__GSHandlerCheck_SEH proc
-        mov     eax, 1          ; ExceptionContinueSearch
-        ret
-__GSHandlerCheck_SEH endp
-
-_TEXT ends
-end
 
 ;++
 ;
@@ -152,5 +135,21 @@ KiAP10: alloc_stack 8                   ; allocate dummy vector
 
         NESTED_END KiInitiateUserApc, _TEXT$00
 
-        end
+        ; before we start we need to fix some linking shit so this fixes it:
+_TEXT segment para 'CODE'
+        public __GSHandlerCheck
+        public __GSHandlerCheck_SEH
 
+__GSHandlerCheck proc
+        mov     eax, 1          ; ExceptionContinueSearch
+        ret
+__GSHandlerCheck endp
+
+__GSHandlerCheck_SEH proc
+        mov     eax, 1          ; ExceptionContinueSearch
+        ret
+__GSHandlerCheck_SEH endp
+
+_TEXT ends
+
+        end

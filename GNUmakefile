@@ -6,3 +6,9 @@ help:
 kernel:
 	@chmod +x ./WRK-v1.2/*.sh
 	@./WRK-v1.2/build.sh
+
+clean:
+	@rm -f base/ntos/ke/BUILD/objamd64/*.obj base/ntos/ke/BUILD/objamd64/*.lib
+
+afterclean: 
+	@git restore WRK-v1.2/base/ntos/BUILD/
